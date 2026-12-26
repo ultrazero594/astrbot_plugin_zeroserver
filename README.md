@@ -339,4 +339,4 @@ CREATE TABLE IF NOT EXISTS chat_db.cross_chat (
 - 验证码绑定（`zsbind`）能证明“QQ 与游戏账号同属一人”，用于已绑定号换绑；旧 `qqbind` 通道按"未绑定才允许"防抢绑，现默认关闭。
 
 ## License
-[MIT](./LICENSE)
+[MITNC-1.1 (MIT + No Capture)](./LICENSE)

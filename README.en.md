@@ -349,4 +349,4 @@ If you host the 【SCRAPE】 pages yourself, match this format (what the parser 
   for rebinding; `qqbind` only works while the QQ is unbound for that game, preventing account squatting.
 
 ## License
-[MIT](./LICENSE)
+[MITNC-1.1 (MIT + No Capture)](./LICENSE)
